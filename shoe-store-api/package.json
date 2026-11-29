@@ -1,0 +1,14 @@
+{
+  "name": "shoe-store-api",
+  "version": "1.0.0",
+  "description": "Local Shoe Store REST API based on Mercyaksss/shoe-store-api extended with full CRUD for shoes and categories",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
+
